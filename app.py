@@ -5,7 +5,7 @@ import time
 app = Flask(__name__)
 
 # Open serial port
-ser = serial.Serial("COM8", 115200, timeout=1)
+ser = serial.Serial("COM10", 115200, timeout=1)
 
 @app.route('/')
 def index():

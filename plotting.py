@@ -7,7 +7,7 @@ from datetime import datetime
 # -------------------------
 # CONFIGURATION
 # -------------------------
-COM_PORT = "COM8"       # Change to your COM port
+COM_PORT = "COM10"       # Change to your COM port
 BAUD_RATE = 115200       # USB CDC ignores baud but required by pyserial
 CSV_FILE = "sensor_log.csv"
 WINDOW = 200             # Number of points in live plot
